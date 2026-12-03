@@ -2,7 +2,7 @@
 agp = "9.5.3"
 kotlin = "2.4.21"
 junit = "4.13.2"
-ksp = "2.3.14"
+ksp = "2.3.15"
 kotlinpoet = "2.4.0"
 jvm = "17"
 activityCompose = "1.13.0"
